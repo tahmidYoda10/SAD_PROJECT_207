@@ -1,0 +1,41 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "com.shanti.shanti_app"
+    compileSdk = 35
+    ndkVersion = "25.1.8937393"
+
+    defaultConfig {
+        applicationId = "com.shanti.shanti_app"
+        minSdk = 21
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0"
+        multiDexEnabled = true
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17  // ✅ 21 থেকে 17 করুন
+        targetCompatibility = JavaVersion.VERSION_17  // ✅ 21 থেকে 17 করুন
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"  // ✅ এই block টা যোগ করুন
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+apply plugin: 'com.google.gms.google-services'

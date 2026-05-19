@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "503288951481",
+    "project_id": "shanti-app-1fa8b",
+    "storage_bucket": "shanti-app-1fa8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503288951481:android:adfc10c8c001cd9b28a168",
+        "android_client_info": {
+          "package_name": "com.shanti.shanti_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGK40w__SbT4Y9T-pA0gamX1ZANPHWVLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
